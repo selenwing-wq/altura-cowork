@@ -181,6 +181,21 @@ Elementos implementados:
 - Imagen adaptable mediante `object-fit`.
 - Espaciados, colores y bordes redondeados.
 
+### Paso 12. Diseño de secciones y tarjetas
+
+Se desarrollaron los estilos visuales de las secciones informativas.
+
+Elementos implementados:
+
+- Estilos generales para las secciones.
+- Diseño de tarjetas mediante CSS Grid.
+- Tres columnas para espacios y testimonios.
+- Efectos hover en las tarjetas.
+- Sombras mediante `box-shadow`.
+- Bordes redondeados con `border-radius`.
+- Organización de preguntas frecuentes.
+- Espaciados mediante `padding`, `margin` y `gap`.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
