@@ -196,6 +196,20 @@ Elementos implementados:
 - Organización de preguntas frecuentes.
 - Espaciados mediante `padding`, `margin` y `gap`.
 
+### Paso 13. Formularios y Footer
+
+Se desarrollaron los estilos visuales de los formularios y el pie de página.
+
+Elementos implementados:
+
+- Diseño del formulario de reservas.
+- Estilos para campos de texto y listas desplegables.
+- Estados visuales de los campos mediante `:focus`.
+- Diseño del formulario de newsletter con Flexbox.
+- Organización del footer mediante CSS Grid.
+- Efectos hover en los enlaces.
+- Uso de variables CSS para mantener la identidad visual.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
