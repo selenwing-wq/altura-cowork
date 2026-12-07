@@ -1,0 +1,104 @@
+/* =========================================
+   1. VARIABLES CSS
+========================================= */
+
+:root {
+
+    --color-primary: #1D3557;
+    --color-secondary: #457B9D;
+    --color-accent: #E9A23B;
+
+    --color-background: #F8F9FA;
+    --color-white: #FFFFFF;
+    --color-text: #333333;
+    --color-muted: #6C757D;
+
+    --font-primary: Arial, sans-serif;
+
+    --container-width: 1200px;
+
+}
+
+
+/* =========================================
+   2. RESET GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   3. ESTILOS GENERALES
+========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: var(--font-primary);
+
+    background-color: var(--color-background);
+
+    color: var(--color-text);
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================
+   4. CONTENEDOR GENERAL
+========================================= */
+
+.container {
+
+    width: 90%;
+
+    max-width: var(--container-width);
+
+    margin: 0 auto;
+
+}
+
+
+/* =========================================
+   5. IMÁGENES
+========================================= */
+
+img {
+
+    max-width: 100%;
+
+    display: block;
+
+}
+
+
+/* =========================================
+   6. ENLACES
+========================================= */
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+
+/* =========================================
+   7. LISTAS
+========================================= */
+
+ul {
+
+    list-style: none;
+
+}

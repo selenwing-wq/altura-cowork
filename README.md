@@ -152,6 +152,21 @@ Elementos implementados:
 - Información de contacto y ubicación.
 - Organización del pie de página mediante contenedores.
 
+### Paso 10. Variables y estilos generales CSS
+
+Se creó la base de estilos globales para Altura Cowork.
+
+Elementos implementados:
+
+- Variables CSS mediante `:root`.
+- Paleta de colores de la marca.
+- Tipografía general.
+- Reset CSS para eliminar márgenes y rellenos predeterminados.
+- Uso de `box-sizing: border-box`.
+- Desplazamiento suave mediante `scroll-behavior`.
+- Estilos generales para imágenes, enlaces y listas.
+- Contenedor reutilizable con ancho máximo.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
