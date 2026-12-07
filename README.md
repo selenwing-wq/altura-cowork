@@ -210,6 +210,20 @@ Elementos implementados:
 - Efectos hover en los enlaces.
 - Uso de variables CSS para mantener la identidad visual.
 
+### Paso 14. Diseño Responsive
+
+Se adaptó la página a diferentes tamaños de pantalla mediante Media Queries.
+
+Elementos implementados:
+
+- Adaptación para computadores, tabletas y celulares.
+- Breakpoints de 992px, 768px y 480px.
+- Reorganización del encabezado y la navegación.
+- Adaptación del Hero mediante Flexbox.
+- Cambio de columnas en las tarjetas mediante CSS Grid.
+- Adaptación de formularios y footer.
+- Ajustes de espaciado y tipografía para pantallas pequeñas.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:

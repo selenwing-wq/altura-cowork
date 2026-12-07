@@ -699,3 +699,123 @@ ul {
     color: #E0E0E0;
     font-size: 14px;
 }
+
+/* =========================================
+18. DISEÑO RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 992px) {
+
+    .nav-list {
+        gap: 15px;
+    }
+
+    .hero-content {
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .spaces-container,
+    .testimonials-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* =========================================
+19. DISEÑO RESPONSIVE - CELULAR
+========================================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .header nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .nav-list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content {
+        flex-direction: column;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .spaces-container,
+    .testimonials-container {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about,
+    .spaces,
+    .faq,
+    .testimonials,
+    .booking,
+    .newsletter {
+        padding: 55px 5%;
+    }
+}
+
+
+/* =========================================
+20. DISEÑO RESPONSIVE - CELULAR PEQUEÑO
+========================================= */
+
+@media (max-width: 480px) {
+
+    .header {
+        justify-content: center;
+    }
+
+    .nav-list {
+        gap: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .spaces-header h2,
+    .faq-header h2,
+    .testimonials-header h2,
+    .booking-header h2 {
+        font-size: 28px;
+    }
+
+    .booking-form {
+        padding: 22px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+}
