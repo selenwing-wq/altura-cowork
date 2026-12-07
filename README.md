@@ -57,6 +57,19 @@ Elementos implementados:
 - Uso de etiquetas semánticas `nav`, `ul` y `li`.
 - Identificación de enlaces mediante atributos `href`.
 
+### Paso 3. Sección Hero
+
+Se construyó la sección principal de presentación de Altura Cowork.
+
+Elementos implementados:
+
+- Título principal mediante la etiqueta `h1`.
+- Texto introductorio y descripción del servicio.
+- Botón de navegación hacia los espacios disponibles.
+- Imagen representativa del coworking.
+- Texto alternativo `alt` para mejorar la accesibilidad.
+- Organización del contenido mediante contenedores `div`.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
