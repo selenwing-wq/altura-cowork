@@ -98,6 +98,18 @@ Elementos implementados:
 - Etiquetas semánticas `article` para organizar cada tarjeta.
 - Jerarquía de encabezados mediante etiquetas `h2` y `h3`.
 
+### Paso 6. Preguntas frecuentes
+
+Se implementó una sección de preguntas frecuentes para resolver las dudas habituales de los usuarios.
+
+Elementos implementados:
+
+- Cuatro preguntas relacionadas con los servicios.
+- Respuestas descriptivas.
+- Etiqueta `details` para crear elementos desplegables.
+- Etiqueta `summary` para identificar cada pregunta.
+- Interacción nativa de HTML sin utilizar JavaScript.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
