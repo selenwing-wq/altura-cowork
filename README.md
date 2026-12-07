@@ -70,6 +70,20 @@ Elementos implementados:
 - Texto alternativo `alt` para mejorar la accesibilidad.
 - Organización del contenido mediante contenedores `div`.
 
+### Paso 4. Sección Nosotros
+
+Se agregó una sección informativa para presentar la identidad y propuesta de valor de Altura Cowork.
+
+Elementos implementados:
+
+- Subtítulo de presentación.
+- Título secundario mediante la etiqueta `h2`.
+- Párrafo descriptivo del servicio.
+- Enlace de navegación hacia la futura sección de reservas.
+- Organización del contenido mediante un contenedor `div`.
+
+Se mantiene la jerarquía de encabezados HTML utilizando un único `h1` principal y encabezados `h2` para las demás secciones.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
