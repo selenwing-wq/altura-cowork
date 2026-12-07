@@ -138,6 +138,20 @@ Elementos implementados:
 - Botón de envío del formulario.
 - Validaciones nativas del navegador mediante HTML.
 
+### Paso 9. Newsletter y Footer
+
+Se completó la estructura HTML principal de la landing page.
+
+Elementos implementados:
+
+- Sección de suscripción al newsletter.
+- Campo de correo electrónico con validación HTML.
+- Botón de suscripción.
+- Footer con identidad de marca.
+- Enlaces de navegación internos.
+- Información de contacto y ubicación.
+- Organización del pie de página mediante contenedores.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
