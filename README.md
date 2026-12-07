@@ -224,6 +224,19 @@ Elementos implementados:
 - Adaptación de formularios y footer.
 - Ajustes de espaciado y tipografía para pantallas pequeñas.
 
+### Paso 15. Accesibilidad y revisión final
+
+Se incorporaron mejoras de accesibilidad y se revisaron los elementos principales del sitio.
+
+Elementos implementados:
+
+- Indicadores de navegación mediante teclado.
+- Estados visuales con `:focus-visible`.
+- Respeto por la preferencia de movimiento reducido.
+- Revisión de etiquetas semánticas HTML.
+- Verificación de textos alternativos en imágenes.
+- Revisión de etiquetas asociadas a campos de formularios.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:

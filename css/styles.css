@@ -819,3 +819,36 @@ ul {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================================
+21. ACCESIBILIDAD
+========================================= */
+
+/* Indicador visible al navegar con teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
+/* Mejorar la lectura de los enlaces */
+a {
+    cursor: pointer;
+}
+
+/* Evitar animaciones cuando el usuario lo solicita */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
