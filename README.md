@@ -84,6 +84,20 @@ Elementos implementados:
 
 Se mantiene la jerarquía de encabezados HTML utilizando un único `h1` principal y encabezados `h2` para las demás secciones.
 
+### Paso 5. Sección de espacios
+
+Se creó una sección para presentar los diferentes espacios disponibles en Altura Cowork.
+
+Elementos implementados:
+
+- Tres tarjetas de espacios.
+- Espacio compartido.
+- Oficina privada.
+- Sala de reuniones.
+- Imágenes descriptivas con atributos `alt`.
+- Etiquetas semánticas `article` para organizar cada tarjeta.
+- Jerarquía de encabezados mediante etiquetas `h2` y `h3`.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
