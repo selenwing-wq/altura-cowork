@@ -110,6 +110,19 @@ Elementos implementados:
 - Etiqueta `summary` para identificar cada pregunta.
 - Interacción nativa de HTML sin utilizar JavaScript.
 
+### Paso 7. Sección de testimonios
+
+Se agregó una sección para presentar experiencias y opiniones de clientes de Altura Cowork.
+
+Elementos implementados:
+
+- Tres tarjetas de testimonios.
+- Opiniones de clientes.
+- Nombre y profesión de cada persona.
+- Etiqueta `blockquote` para representar las citas.
+- Etiqueta `article` para organizar cada testimonio.
+- Encabezados `h3` para identificar a los autores.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
