@@ -377,6 +377,95 @@
 
 </section>
 
+<!-- SECCIÓN RESERVAS -->
+<section class="booking" id="reservar">
+
+    <div class="booking-header">
+
+        <p class="section-subtitle">
+            RESERVA TU ESPACIO
+        </p>
+
+        <h2>
+            Trabaja con nosotros
+        </h2>
+
+        <p>
+            Completa el formulario y solicita tu espacio
+            ideal en Altura Cowork.
+        </p>
+
+    </div>
+
+    <form class="booking-form">
+
+        <div class="form-group">
+
+            <label for="nombre">Nombre completo</label>
+
+            <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Escribe tu nombre"
+                required
+            >
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="correo">Correo electrónico</label>
+
+            <input
+                type="email"
+                id="correo"
+                name="correo"
+                placeholder="ejemplo@correo.com"
+                required
+            >
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="espacio">Tipo de espacio</label>
+
+            <select id="espacio" name="espacio" required>
+
+                <option value="">Selecciona un espacio</option>
+
+                <option value="compartido">Espacio compartido</option>
+
+                <option value="privado">Oficina privada</option>
+
+                <option value="reuniones">Sala de reuniones</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="fecha">Fecha de reserva</label>
+
+            <input
+                type="date"
+                id="fecha"
+                name="fecha"
+                required
+            >
+
+        </div>
+
+        <button type="submit" class="btn-primary">
+            Solicitar reserva
+        </button>
+
+    </form>
+
+</section>
+
 </main>
 
     <footer>

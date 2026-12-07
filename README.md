@@ -123,6 +123,21 @@ Elementos implementados:
 - Etiqueta `article` para organizar cada testimonio.
 - Encabezados `h3` para identificar a los autores.
 
+### Paso 8. Formulario de reservas
+
+Se implementó un formulario para que los visitantes puedan solicitar espacios de trabajo.
+
+Elementos implementados:
+
+- Campo de nombre completo.
+- Campo de correo electrónico.
+- Selector de tipo de espacio.
+- Campo para seleccionar fecha.
+- Etiquetas `label` asociadas a sus respectivos campos mediante `for` e `id`.
+- Atributo `required` para establecer campos obligatorios.
+- Botón de envío del formulario.
+- Validaciones nativas del navegador mediante HTML.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
