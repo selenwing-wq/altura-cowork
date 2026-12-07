@@ -167,6 +167,20 @@ Elementos implementados:
 - Estilos generales para imágenes, enlaces y listas.
 - Contenedor reutilizable con ancho máximo.
 
+### Paso 11. Encabezado, botones y Hero
+
+Se implementaron los primeros estilos de las secciones principales.
+
+Elementos implementados:
+
+- Encabezado con distribución mediante Flexbox.
+- Navegación horizontal.
+- Estilos para el logotipo.
+- Botones principales con efectos hover.
+- Hero organizado en dos columnas.
+- Imagen adaptable mediante `object-fit`.
+- Espaciados, colores y bordes redondeados.
+
 ## Secciones previstas
 
 La landing page contará con las siguientes secciones:
