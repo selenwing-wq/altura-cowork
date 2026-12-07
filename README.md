@@ -259,20 +259,61 @@ La landing page contará con las siguientes secciones:
 - Se utiliza CSS tradicional, sin frameworks.
 - Se prioriza la accesibilidad y la adaptación a diferentes tamaños de pantalla.
 
-## Cómo visualizar el proyecto
-
-1. Clonar el repositorio.
-2. Abrir la carpeta `altura-cowork` en Visual Studio Code.
-3. Abrir el archivo `index.html` en un navegador.
-
 ## Control de versiones
 
 El desarrollo se organiza mediante commits progresivos para registrar cada etapa del proyecto.
 
-Repositorio:
+## Características del proyecto
 
-[GitHub - Altura Cowork](https://github.com/selenwing-wq/altura-cowork)
+- Página web de coworking.
+- Navegación entre secciones.
+- Presentación de espacios disponibles.
+- Preguntas frecuentes interactivas mediante HTML.
+- Sección de testimonios.
+- Formulario de reservas con validación HTML.
+- Formulario de suscripción al newsletter.
+- Diseño adaptable a dispositivos móviles.
+- Mejoras de accesibilidad.
 
----
+## Tecnologías utilizadas
 
-**Estado del proyecto:** desarrollo en progreso.
+- HTML5.
+- CSS3.
+- Flexbox.
+- CSS Grid.
+- Media Queries.
+- Variables CSS.
+- Git y GitHub.
+
+## Diseño Responsive
+
+Se utilizaron tres puntos de interrupción:
+
+- 992px: adaptación para tabletas.
+- 768px: adaptación para celulares.
+- 480px: adaptación para celulares pequeños.
+
+## Accesibilidad
+
+Se implementaron:
+
+- Etiquetas semánticas HTML.
+- Textos alternativos en imágenes.
+- Etiquetas asociadas a los campos de formularios.
+- Indicadores de navegación mediante teclado.
+- Estados `:focus-visible`.
+- Preferencia de movimiento reducido.
+
+## Ejecución del proyecto
+
+1. Clonar el repositorio.
+2. Abrir la carpeta del proyecto.
+3. Abrir el archivo index.html en un navegador.
+
+## Limitaciones
+
+Los formularios cuentan con validación nativa de HTML, pero no tienen conexión con un backend ni almacenan información.
+
+## Repositorio
+
+https://github.com/selenwing-wq/altura-cowork
