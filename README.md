@@ -1,0 +1,98 @@
+# Altura Cowork
+
+Landing page para Altura Cowork, un espacio de trabajo colaborativo diseñado para conectar profesionales, emprendedores y equipos de trabajo.
+
+El proyecto busca presentar los servicios, espacios y beneficios del coworking mediante una página web moderna, accesible y adaptable a diferentes dispositivos.
+
+## Objetivo del proyecto
+
+Construir una landing page utilizando HTML5 y CSS3 tradicional, aplicando buenas prácticas de desarrollo web, organización del código, accesibilidad y diseño responsive.
+
+## Tecnologías utilizadas
+
+- HTML5: estructura y contenido semántico.
+- CSS3: estilos visuales y diseño responsive.
+- Git: control de versiones.
+- GitHub: almacenamiento y seguimiento del proyecto.
+
+## Estructura del proyecto
+
+```text
+altura-cowork/
+│
+├── index.html
+│
+├── css/
+│   └── styles.css
+│
+└── README.md
+```
+
+## Avances del desarrollo
+
+### Paso 1. Estructura HTML inicial
+
+Se creó la estructura básica del documento HTML5.
+
+Elementos implementados:
+
+- Declaración del documento HTML5.
+- Configuración del idioma español.
+- Configuración de caracteres UTF-8.
+- Configuración de viewport para dispositivos móviles.
+- Título de la página.
+- Vinculación de la hoja de estilos CSS.
+- Estructura semántica inicial con `header`, `main`, `section` y `footer`.
+
+### Paso 2. Encabezado y navegación
+
+Se construyó el encabezado principal de la página.
+
+Elementos implementados:
+
+- Logotipo textual Altura.
+- Menú de navegación.
+- Lista de enlaces internos.
+- Botón de reserva.
+- Uso de etiquetas semánticas `nav`, `ul` y `li`.
+- Identificación de enlaces mediante atributos `href`.
+
+## Secciones previstas
+
+La landing page contará con las siguientes secciones:
+
+1. Encabezado y navegación.
+2. Hero o presentación principal.
+3. Nosotros.
+4. Espacios disponibles.
+5. Preguntas frecuentes.
+6. Testimonios.
+7. Formulario de reservas.
+8. Boletín de noticias.
+9. Pie de página.
+
+## Decisiones técnicas
+
+- Se utiliza HTML semántico para mejorar la organización y comprensión del contenido.
+- Se emplean enlaces internos para facilitar la navegación entre secciones.
+- Se separan los archivos HTML y CSS para mantener el código organizado.
+- Se utiliza CSS tradicional, sin frameworks.
+- Se prioriza la accesibilidad y la adaptación a diferentes tamaños de pantalla.
+
+## Cómo visualizar el proyecto
+
+1. Clonar el repositorio.
+2. Abrir la carpeta `altura-cowork` en Visual Studio Code.
+3. Abrir el archivo `index.html` en un navegador.
+
+## Control de versiones
+
+El desarrollo se organiza mediante commits progresivos para registrar cada etapa del proyecto.
+
+Repositorio:
+
+[GitHub - Altura Cowork](https://github.com/selenwing-wq/altura-cowork)
+
+---
+
+**Estado del proyecto:** desarrollo en progreso.
